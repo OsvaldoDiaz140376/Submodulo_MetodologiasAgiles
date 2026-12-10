@@ -1,0 +1,12 @@
+{
+  "clave": "3I-16",
+  "grupo": "3°I",
+  "aciertos": 24,
+  "total": 25,
+  "calificacion": 9.6,
+  "fallos": [
+    "format2f"
+  ],
+  "fecha": "2026-12-10 20:24",
+  "verificacion": "QZ-878B35"
+}
