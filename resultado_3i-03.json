@@ -1,0 +1,16 @@
+{
+  "clave": "3I-03",
+  "grupo": "3°I",
+  "aciertos": 20,
+  "total": 25,
+  "calificacion": 8.0,
+  "fallos": [
+    "registrar",
+    "limite_mayor",
+    "int_input",
+    "break",
+    "kanban_wip"
+  ],
+  "fecha": "2026-12-10 20:30",
+  "verificacion": "QZ-7A9F35"
+}
