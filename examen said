@@ -1,0 +1,23 @@
+{
+  "clave": "3I-32",
+  "grupo": "3°I",
+  "aciertos": 13,
+  "total": 25,
+  "calificacion": 5.2,
+  "fallos": [
+    "registrar",
+    "limite_mayor",
+    "jugador_monedas",
+    "jugador_nombre",
+    "while",
+    "print_varios",
+    "break",
+    "round2",
+    "randint",
+    "scrum_incremento",
+    "kanban_pull",
+    "duelo_gana"
+  ],
+  "fecha": "2026-12-10 20:30",
+  "verificacion": "QZ-43A742"
+}
