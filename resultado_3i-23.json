@@ -1,0 +1,17 @@
+{
+  "clave": "3I-23",
+  "grupo": "3°I",
+  "aciertos": 19,
+  "total": 25,
+  "calificacion": 7.6,
+  "fallos": [
+    "limite_mayor",
+    "duplica",
+    "contador",
+    "int_input",
+    "duelo_regla",
+    "kanban_cuello"
+  ],
+  "fecha": "2026-12-10 20:40",
+  "verificacion": "QZ-87B7BA"
+}
