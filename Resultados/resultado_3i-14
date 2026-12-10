@@ -1,1 +1,12 @@
-resultado_3i-14.json
+{
+  "clave": "3I-14",
+  "grupo": "3°I",
+  "aciertos": 24,
+  "total": 25,
+  "calificacion": 9.6,
+  "fallos": [
+    "for_range"
+  ],
+  "fecha": "2026-12-10 20:34",
+  "verificacion": "QZ-D96392"
+}
