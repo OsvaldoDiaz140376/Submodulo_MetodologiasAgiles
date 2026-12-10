@@ -1,0 +1,15 @@
+{
+  "clave": "3I-22",
+  "grupo": "3°I",
+  "aciertos": 21,
+  "total": 25,
+  "calificacion": 8.4,
+  "fallos": [
+    "limite_mayor",
+    "import_random",
+    "randint",
+    "str_conv"
+  ],
+  "fecha": "2026-12-10 20:52",
+  "verificacion": "QZ-730427"
+}

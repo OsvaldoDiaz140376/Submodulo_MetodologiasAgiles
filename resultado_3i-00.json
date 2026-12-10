@@ -1,0 +1,14 @@
+{
+  "clave": "3I-00",
+  "equipo": "3I-00",
+  "grupo": "3°I",
+  "aciertos": 13,
+  "total": 15,
+  "calificacion": 8.67,
+  "fallos": [
+    "jugador_nombre",
+    "for_range"
+  ],
+  "fecha": "2026-12-08 04:50",
+  "verificacion": "QZ-2C1B39"
+}
