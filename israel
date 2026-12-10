@@ -1,0 +1,12 @@
+{
+  "clave": "3I-29",
+  "grupo": "3°I",
+  "aciertos": 24,
+  "total": 25,
+  "calificacion": 9.6,
+  "fallos": [
+    "duelo_regla"
+  ],
+  "fecha": "2026-12-10 20:46",
+  "verificacion": "QZ-5187E7"
+}
