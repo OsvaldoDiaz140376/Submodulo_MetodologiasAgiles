@@ -1,0 +1,13 @@
+{
+  "clave": "3I-10",
+  "grupo": "3°I",
+  "aciertos": 23,
+  "total": 25,
+  "calificacion": 9.2,
+  "fallos": [
+    "registrar",
+    "limite_mayor"
+  ],
+  "fecha": "2026-12-11 03:46",
+  "verificacion": "QZ-E99123"
+}
