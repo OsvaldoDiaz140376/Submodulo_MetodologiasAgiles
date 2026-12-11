@@ -1,0 +1,9 @@
+{
+  "clave": "3I-24",
+  "grupo": "3°I",
+  "aciertos": 24,
+  "total": 25,
+  "calificacion": 9.6,
+  "fallos": [
+    "duelo_regla"
+  ],
